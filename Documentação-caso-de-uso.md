@@ -15,3 +15,11 @@ Esse caso o usuário vai poder a excluir a tarefa que desejar.
 # Caso de uso alterar tarefa
 
 Esse caso o usuário pode alterar suas tarefas.
+
+# Caso de uso consultar tarefa
+
+Esse caso o usuário pode visualizar as tarefas que tem a cumprir.
+
+# Caso de uso finalizar tarefa
+
+Esse caso o usuário pode visualizar as tarefas realizadas.
