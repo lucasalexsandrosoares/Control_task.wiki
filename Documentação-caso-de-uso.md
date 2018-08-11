@@ -7,3 +7,7 @@ O diagrama apresenta as funcionalidades do aplicativo.
 # Caso de uso Criar tarefa
 
 Esse caso o usuário vai criar a tarefa.
+
+# Caso de uso excluir tarefa
+
+Esse caso o usuário vai poder a excluir a tarefa que desejar.
