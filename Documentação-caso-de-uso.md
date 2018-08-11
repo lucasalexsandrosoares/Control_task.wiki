@@ -1,3 +1,5 @@
 # Diagrama de caso de uso
 
+O diagrama apresenta as funcionalidades do aplicativo.
+
 ![caso de uso](https://user-images.githubusercontent.com/40281699/43986228-b916331e-9ce4-11e8-9f8e-9b5b5cf4cea9.PNG)
