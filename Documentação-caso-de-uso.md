@@ -11,3 +11,7 @@ Esse caso o usuário vai criar a tarefa.
 # Caso de uso excluir tarefa
 
 Esse caso o usuário vai poder a excluir a tarefa que desejar.
+
+# Caso de uso alterar tarefa
+
+Esse caso o usuário pode alterar suas tarefas.
